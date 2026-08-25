@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio profesional de Juan Felipe Aguillón — desarrollo web, diseño UI/UX y soluciones digitales.">
+  <title>Juan Felipe Aguillón | JUANDEV</title>
+  <link rel="shortcut icon" href="unnamed.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="navbar" id="navbar">
+    <a href="#inicio" class="logo" aria-label="JUANDEV - Inicio">JUAN<span>DEV</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="#inicio" class="active">Inicio</a>
+      <a href="#sobre-mi">Sobre Mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero section" id="inicio">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Disponible para nuevos proyectos</div>
+        <p class="hello">Hola, soy <strong>Juan</strong> 👋</p>
+        <h1>Creo experiencias <span class="gradient-text">digitales</span> que destacan.</h1>
+        <p class="hero-description">
+          Desarrollador web enfocado en construir productos modernos, rápidos y visualmente impactantes,
+          combinando código limpio con una experiencia de usuario memorable.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn">Ver mi trabajo <span>→</span></a>
+          <a href="#contacto" class="btn btn-ghost">Hablemos</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>+3</strong><span>Proyectos</span></div>
+          <div><strong>100%</strong><span>Creatividad</span></div>
+          <div><strong>24/7</strong><span>Curiosidad</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="code-window glass-card">
+          <div class="window-bar">
+            <span></span><span></span><span></span>
+            <small>juandev.js</small>
+          </div>
+          <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-cyan">"Juan Felipe"</span>,
+  role: <span class="code-cyan">"<span id="typing-text">Desarrollador Web</span>"</span>,
+  passion: <span class="code-cyan">"crear"</span>,
+  coffee: <span class="code-orange">true</span>
+};
+
+developer.<span class="code-blue">build</span>();</code></pre>
+        </div>
+        <div class="floating-card card-a">⚡ Código + Diseño</div>
+        <div class="floating-card card-b">✦ Ideas que cobran vida</div>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section class="section" id="sobre-mi">
+      <div class="section-heading reveal">
+        <span class="section-kicker">01 / SOBRE MÍ</span>
+        <h2 class="gradient-text">¿Quién soy?</h2>
+        <p>Más que escribir código, me gusta convertir problemas en experiencias digitales.</p>
+      </div>
+      <div class="about-grid">
+        <div class="profile-card glass-card reveal">
+          <div class="profile-img"></div>
+          <div>
+            <span class="profile-label">JUAN FELIPE AGUILLÓN</span>
+            <h3>Arquitecto digital en formación.</h3>
+            <p>Apasionado por la tecnología, el diseño y la creación de soluciones que realmente tengan propósito.</p>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <p>
+            Soy más que un simple programador; soy un <strong>arquitecto digital</strong>. Mi pasión no es solo
+            escribir líneas de código, sino resolver problemas complejos con soluciones elegantes y eficientes.
+          </p>
+          <p>
+            Me interesa construir aplicaciones web rápidas, accesibles y visualmente impactantes, cuidando tanto
+            la parte técnica como cada detalle de la experiencia del usuario.
+          </p>
+          <div class="about-tags">
+            <span>Creatividad</span><span>Aprendizaje</span><span>Desarrollo Web</span><span>UI/UX</span>
+          </div>
+          <a href="#contacto" class="text-link">Trabajemos juntos ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section skills-section" id="habilidades">
+      <div class="section-heading reveal">
+        <span class="section-kicker">02 / HABILIDADES</span>
+        <h2 class="gradient-text">Arsenal técnico</h2>
+        <p>Herramientas que uso para transformar ideas en productos funcionales.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-card glass-card reveal">
+          <div class="skill-box">
+            <div class="skill-info"><span>HTML5 / CSS3</span><b>95%</b></div>
+            <div class="progress-bg"><div class="progress-bar" data-width="95%"></div></div>
+          </div>
+          <div class="skill-box">
+            <div class="skill-info"><span>JavaScript (ES6+)</span><b>85%</b></div>
+            <div class="progress-bg"><div class="progress-bar" data-width="85%"></div></div>
+          </div>
+          <div class="skill-box">
+            <div class="skill-info"><span>React / Frameworks</span><b>70%</b></div>
+            <div class="progress-bg"><div class="progress-bar" data-width="70%"></div></div>
+          </div>
+          <div class="skill-box">
+            <div class="skill-info"><span>UI / UX</span><b>80%</b></div>
+            <div class="progress-bg"><div class="progress-bar" data-width="80%"></div></div>
+          </div>
+        </div>
+        <div class="tech-grid reveal">
+          <div class="tech-item glass-card"><strong>HTML</strong><span>Semántica</span></div>
+          <div class="tech-item glass-card"><strong>CSS</strong><span>Interfaces</span></div>
+          <div class="tech-item glass-card"><strong>JS</strong><span>Interactividad</span></div>
+          <div class="tech-item glass-card"><strong>React</strong><span>Componentes</span></div>
+          <div class="tech-item glass-card"><strong>Node</strong><span>Backend</span></div>
+          <div class="tech-item glass-card"><strong>Git</strong><span>Versionado</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="section-heading reveal">
+        <span class="section-kicker">03 / PROYECTOS</span>
+        <h2 class="gradient-text">Cosas que he construido</h2>
+        <p>Una selección de ideas y proyectos para demostrar lo que puedo crear.</p>
+      </div>
+      <div class="grid-projects">
+        <article class="project-card glass-card reveal" data-project="E-Commerce App">
+          <div class="project-number">01</div>
+          <div class="project-icon">↗</div>
+          <h3>E-Commerce App</h3>
+          <p>Plataforma completa de ventas con carrito de compras y una experiencia pensada para convertir visitas en clientes.</p>
+          <div class="tech-tags"><span>React</span><span>Node.js</span><span>UX</span></div>
+          <button class="project-link modal-trigger">Explorar proyecto <span>→</span></button>
+        </article>
+        <article class="project-card glass-card reveal" data-project="Dashboard Admin">
+          <div class="project-number">02</div>
+          <div class="project-icon">⌁</div>
+          <h3>Dashboard Admin</h3>
+          <p>Panel administrativo para gestión de usuarios, métricas y visualización de datos de forma clara y eficiente.</p>
+          <div class="tech-tags"><span>Firebase</span><span>Vue</span><span>Data</span></div>
+          <button class="project-link modal-trigger">Explorar proyecto <span>→</span></button>
+        </article>
+        <article class="project-card glass-card reveal" data-project="Portfolio Pro">
+          <div class="project-number">03</div>
+          <div class="project-icon">✦</div>
+          <h3>Portfolio Pro</h3>
+          <p>Portafolio moderno con animaciones, partículas, secciones interactivas y una identidad visual neón.</p>
+          <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <button class="project-link modal-trigger">Explorar proyecto <span>→</span></button>
+        </article>
+      </div>
+      <div class="center reveal">
+        <a class="btn btn-ghost" href="https://github.com/aguillon06" target="_blank" rel="noopener noreferrer">Ver GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
+      <div class="section-heading reveal">
+        <span class="section-kicker">04 / SERVICIOS</span>
+        <h2 class="gradient-text">Soluciones digitales</h2>
+        <p>Servicios pensados para llevar una idea desde el concepto hasta una presencia web profesional.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card glass-card price-card reveal">
+          <span class="service-index">01</span>
+          <h3>Landing Page</h3>
+          <p class="price">$150 <small>USD</small></p>
+          <ul>
+            <li>Diseño responsivo</li><li>Animaciones modernas</li><li>Formulario de contacto</li><li>Optimización SEO</li>
+          </ul>
+          <a href="#contacto" class="btn">Me interesa</a>
+        </article>
+        <article class="service-card glass-card price-card featured reveal">
+          <span class="popular">MÁS POPULAR</span>
+          <span class="service-index">02</span>
+          <h3>Portfolio Pro</h3>
+          <p class="price">$250 <small>USD</small></p>
+          <ul>
+            <li>Todo lo de la Landing</li><li>Partículas interactivas</li><li>Secciones personalizadas</li><li>Modales y microinteracciones</li>
+          </ul>
+          <a href="#contacto" class="btn">Me interesa</a>
+        </article>
+        <article class="service-card glass-card price-card reveal">
+          <span class="service-index">03</span>
+          <h3>Web App / E-Commerce</h3>
+          <p class="price">$500+ <small>USD</small></p>
+          <ul>
+            <li>Base de datos y login</li><li>Pasarela de pagos</li><li>Panel administrativo</li><li>Mantenimiento inicial</li>
+          </ul>
+          <a href="#contacto" class="btn">Me interesa</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact-section" id="contacto">
+      <div class="contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-kicker">05 / CONTACTO</span>
+          <h2>¿Tienes una idea?<br><span class="gradient-text">Hagámosla real.</span></h2>
+          <p>Cuéntame qué quieres construir. El formulario envía tu propuesta directamente a través de Formspree.</p>
+          <div class="contact-details">
+            <div><span>✉</span><p>Disponible para proyectos<br><strong>Web &amp; Digital</strong></p></div>
+            <div><span>⌁</span><p>GitHub<br><strong>@aguillon06</strong></p></div>
+          </div>
+        </div>
+        <div class="contact-form-wrap glass-card reveal">
+          <form id="contact-form" action="https://formspree.io/f/xgolorna" method="POST">
+            <div class="form-group"><label for="name">Tu nombre</label><input id="name" type="text" name="name" placeholder="Ej. Juan Pérez" required></div>
+            <div class="form-group"><label for="email">Correo electrónico</label><input id="email" type="email" name="email" placeholder="juan@ejemplo.com" required></div>
+            <div class="form-group"><label for="message">Mensaje</label><textarea id="message" name="message" rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea></div>
+            <button type="submit" class="btn btn-submit" id="submit-btn">ENVIAR MENSAJE <span>→</span></button>
+            <p id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>JUAN<span class="footer-accent">DEV</span></span>
+    <span>Diseñado &amp; construido con código.</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <!-- Modal de proyectos -->
+  <div class="modal" id="project-modal" aria-hidden="true">
+    <div class="modal-content glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-modal" id="closeModal" aria-label="Cerrar">×</button>
+      <span class="section-kicker">DETALLES DEL PROYECTO</span>
+      <h2 id="modal-title" class="gradient-text"></h2>
+      <p id="modal-description"></p>
+      <div id="modal-tech" class="tech-tags"></div>
+      <a id="modal-link" href="https://github.com/aguillon06" target="_blank" rel="noopener noreferrer" class="btn">Ver GitHub ↗</a>
+    </div>
+  </div>
+
+  <script>
+    // ===== PARTICULAS =====
+    const canvas = document.getElementById("particles");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    const mouse = { x: null, y: null, radius: 130 };
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      createParticles();
+    }
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.vx = (Math.random() - .5) * .55;
+        this.vy = (Math.random() - .5) * .55;
+        this.size = Math.random() * 1.8 + .5;
+      }
+      update() {
+        this.x += this.vx; this.y += this.vy;
+        if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+        if (mouse.x !== null) {
+          const dx = mouse.x - this.x, dy = mouse.y - this.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < mouse.radius && dist > 0) {
+            this.x -= dx / dist * 0.25;
+            this.y -= dy / dist * 0.25;
+          }
+        }
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(0,242,255,.8)";
+        ctx.fill();
+      }
+    }
+
+    function createParticles() {
+      particles = Array.from({ length: Math.min(110, Math.floor(window.innerWidth / 11)) }, () => new Particle());
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p, i) => {
+        p.update(); p.draw();
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j];
+          const dist = Math.hypot(p.x - q.x, p.y - q.y);
+          if (dist < 105) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(0,242,255,${(1 - dist / 105) * .17})`;
+            ctx.lineWidth = .6;
+            ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    window.addEventListener("resize", resizeCanvas);
+    window.addEventListener("mousemove", e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+    window.addEventListener("mouseout", () => { mouse.x = mouse.y = null; });
+    resizeCanvas(); animateParticles();
+
+    // ===== TYPING =====
+    const typing = document.getElementById("typing-text");
+    const words = ["Desarrollador Web", "Diseñador UI/UX", "Creador Digital"];
+    let wi = 0, ci = 0, deleting = false;
+    function typeLoop() {
+      const word = words[wi];
+      typing.textContent = deleting ? word.slice(0, --ci) : word.slice(0, ++ci);
+      if (!deleting && ci === word.length) { deleting = true; return setTimeout(typeLoop, 1600); }
+      if (deleting && ci === 0) { deleting = false; wi = (wi + 1) % words.length; }
+      setTimeout(typeLoop, deleting ? 65 : 105);
+    }
+    typeLoop();
+
+    // ===== MENU MOVIL =====
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.classList.toggle("open", open);
+      menuToggle.setAttribute("aria-expanded", open);
+    });
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      navLinks.classList.remove("open"); menuToggle.classList.remove("open");
+    }));
+
+    // ===== NAVEGACION ACTIVA =====
+    const sections = document.querySelectorAll("section[id]");
+    const navItems = document.querySelectorAll(".nav-links a");
+    const observerNav = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navItems.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    sections.forEach(s => observerNav.observe(s));
+
+    // ===== REVEAL =====
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add("visible"); revealObserver.unobserve(entry.target); }
+      });
+    }, { threshold: .12 });
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    // ===== BARRAS =====
+    const skillObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.querySelectorAll(".progress-bar").forEach(bar => bar.style.width = bar.dataset.width);
+          skillObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .3 });
+    document.querySelectorAll(".skills-card").forEach(el => skillObserver.observe(el));
+
+    // ===== PARTICULAS AL HACER CLICK =====
+    function clickParticles(x, y) {
+      for (let i = 0; i < 16; i++) {
+        const p = document.createElement("i");
+        p.className = "click-particle";
+        p.style.left = x + "px"; p.style.top = y + "px";
+        p.style.setProperty("--x", ((Math.random() - .5) * 180) + "px");
+        p.style.setProperty("--y", ((Math.random() - .5) * 180) + "px");
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 850);
+      }
+    }
+    document.addEventListener("click", e => {
+      if (e.target.closest(".btn, .project-link, .logo")) clickParticles(e.clientX, e.clientY);
+    });
+
+    // ===== BRILLO CON MOUSE =====
+    document.querySelectorAll(".glass-card").forEach(card => {
+      card.addEventListener("pointermove", e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+        card.style.setProperty("--my", `${e.clientY - r.top}px`);
+      });
+    });
+
+    // ===== MODAL =====
+    const projectData = {
+      "E-Commerce App": {
+        desc: "Plataforma completa de ventas con carrito de compras, arquitectura orientada a una experiencia fluida y preparada para crecer.",
+        tech: ["React", "Node.js", "E-Commerce"]
+      },
+      "Dashboard Admin": {
+        desc: "Panel administrativo para gestionar usuarios y visualizar información importante de forma rápida y ordenada.",
+        tech: ["Firebase", "Vue", "Dashboard"]
+      },
+      "Portfolio Pro": {
+        desc: "Portafolio profesional de una sola página con navegación por secciones, animaciones, partículas y formulario de contacto.",
+        tech: ["HTML", "CSS", "JavaScript"]
+      }
+    };
+    const modal = document.getElementById("project-modal");
+    const modalTitle = document.getElementById("modal-title");
+    const modalDescription = document.getElementById("modal-description");
+    const modalTech = document.getElementById("modal-tech");
+    function openModal(name) {
+      const data = projectData[name];
+      modalTitle.textContent = name;
+      modalDescription.textContent = data.desc;
+      modalTech.innerHTML = data.tech.map(t => `<span>${t}</span>`).join("");
+      modal.classList.add("show"); modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+    }
+    function closeModal() {
+      modal.classList.remove("show"); modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+    }
+    document.querySelectorAll(".project-card").forEach(card => {
+      card.addEventListener("click", e => {
+        if (!e.target.closest("a")) openModal(card.dataset.project);
+      });
+    });
+    document.getElementById("closeModal").addEventListener("click", closeModal);
+    modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+    // ===== FORMULARIO FORMSPREE =====
+    const form = document.getElementById("contact-form");
+    const status = document.getElementById("form-status");
+    const submitBtn = document.getElementById("submit-btn");
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const rect = submitBtn.getBoundingClientRect();
+      clickParticles(rect.left + rect.width / 2, rect.top + rect.height / 2);
+      const original = submitBtn.innerHTML;
+      submitBtn.innerHTML = "ENVIANDO IDEA..."; submitBtn.classList.add("loading");
+      status.className = "";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST", body: new FormData(form),
+          headers: { "Accept": "application/json" }
+        });
+        if (response.ok) {
+          status.textContent = "¡Propuesta enviada! ✨ Revisaré tu idea pronto.";
+          status.className = "success"; form.reset();
+        } else {
+          status.textContent = "Hubo un error al enviar. Inténtalo de nuevo.";
+          status.className = "error";
+        }
+      } catch {
+        status.textContent = "Error de conexión. Revisa tu internet e inténtalo de nuevo.";
+        status.className = "error";
+      } finally {
+        submitBtn.innerHTML = original; submitBtn.classList.remove("loading");
+      }
+    });
+  </script>
+</body>
+</html>
